@@ -1,0 +1,94 @@
+{
+  "project": "QASR — Riyadh Private Residences",
+  "assets": [
+    {
+      "id": "estate-aerial",
+      "path": "public/media/images/estate-aerial.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "villa-exterior-original",
+      "path": "reference/images/villa-exterior-original.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "villa-sunset",
+      "path": "public/media/images/villa-sunset.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "villa-cutaway",
+      "path": "public/media/images/villa-cutaway.png",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "id": "villa-entrance",
+      "path": "public/media/images/villa-entrance.png",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "id": "villa-exterior",
+      "path": "public/media/images/villa-exterior.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "villa-living",
+      "path": "public/media/images/villa-living.png",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "id": "villa-suite",
+      "path": "public/media/images/villa-suite.png",
+      "dimensions": [
+        1670,
+        941
+      ]
+    },
+    {
+      "id": "villa-courtyard",
+      "path": "public/media/images/villa-courtyard.png",
+      "dimensions": [
+        1670,
+        941
+      ]
+    },
+    {
+      "path": "public/media/videos/estate-to-entrance.mp4"
+    },
+    {
+      "path": "reference/videos/estate-to-villa.mp4"
+    },
+    {
+      "path": "reference/videos/villa-to-entrance.mp4"
+    },
+    {
+      "path": "reference/frames/video-01-final.png"
+    },
+    {
+      "path": "public/media/images/entrance-final-frame.png"
+    }
+  ],
+  "primaryVideo": "/media/videos/estate-to-entrance.mp4",
+  "note": "Approved blended transition; conceptual cutaway, not a measured 3D model."
+}
